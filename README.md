@@ -1,36 +1,211 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🚀 Next.js Deployment using Docker, Terraform & CI/CD
 
-## Getting Started
+This project demonstrates a **complete DevOps deployment pipeline for a Next.js application** using **Docker, Terraform, and CI/CD automation**.  
+The goal of this project is to automate **infrastructure provisioning, containerization, and application deployment** following modern **DevOps best practices**.
 
-First, run the development server:
+---
+
+# 📌 Project Overview
+
+This project includes:
+
+- ⚡ Next.js Application
+- 🐳 Docker Containerization
+- ☁️ Infrastructure Provisioning using Terraform
+- 🔄 Automated CI/CD Pipeline
+- 📦 Production-ready deployment setup
+
+The infrastructure and application deployment are fully automated, making the system **scalable, repeatable, and easy to maintain**.
+
+---
+
+# 🏗 Architecture
+
+User Request  
+⬇  
+Server / Cloud Instance  
+⬇  
+Docker Container (Next.js Application)  
+⬇  
+Infrastructure Managed by Terraform  
+
+---
+
+# 📂 Project Structure
+
+```
+.
+├── app/                # Next.js App Router pages
+├── components/         # Reusable UI components
+├── lib/                # Utility functions
+├── models/             # Application data models
+├── public/             # Static assets
+│
+├── terraform/          # Infrastructure as Code
+│   ├── main.tf
+│   ├── variables.tf
+│   └── outputs.tf
+│
+├── Dockerfile          # Docker container configuration
+├── .dockerignore       # Files ignored by Docker
+├── .gitignore          # Files ignored by Git
+│
+├── next.config.mjs     # Next.js configuration
+├── postcss.config.mjs  # PostCSS configuration
+├── jsconfig.json       # JavaScript configuration
+│
+├── package.json        # Project dependencies
+├── package-lock.json
+│
+└── README.md
+```
+
+---
+
+# 🐳 Docker Setup
+
+The application is containerized using **Docker** to ensure consistent deployment across different environments.
+
+### Build Docker Image
+
+```bash
+docker build -t nextjs-app .
+```
+
+### Run Docker Container
+
+```bash
+docker run -p 3000:3000 nextjs-app
+```
+
+Now open in browser:
+
+```
+http://localhost:3000
+```
+
+---
+
+# ☁️ Terraform Infrastructure Setup
+
+Terraform is used to provision cloud infrastructure automatically.
+
+### Step 1: Initialize Terraform
+
+```bash
+terraform init
+```
+
+### Step 2: Plan Infrastructure
+
+```bash
+terraform plan
+```
+
+### Step 3: Apply Infrastructure
+
+```bash
+terraform apply
+```
+
+Terraform will automatically create the required infrastructure resources.
+
+---
+
+# 🔄 CI/CD Pipeline
+
+The project uses a **CI/CD pipeline** to automate the deployment process.
+
+### Pipeline Workflow
+
+1. Developer pushes code to GitHub
+2. CI pipeline is triggered automatically
+3. Docker image is built
+4. Image is pushed to container registry
+5. Terraform provisions infrastructure
+6. Application is deployed automatically
+
+### Benefits
+
+- Automated deployment
+- Faster development workflow
+- Reduced manual errors
+- Infrastructure as Code
+- Scalable and reliable system
+
+---
+
+# ⚙️ Tech Stack
+
+### Frontend
+
+- Next.js
+- React
+- Tailwind CSS
+
+### DevOps Tools
+
+- Docker
+- Terraform
+- CI/CD Automation
+
+### Cloud
+
+- Cloud Infrastructure Provisioning
+
+---
+
+# 🚀 Run Project Locally
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/your-username/your-repository-name.git
+```
+
+### 2. Navigate to Project
+
+```bash
+cd your-repository-name
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Application will start on:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 📈 Future Improvements
 
-To learn more about Next.js, take a look at the following resources:
+- Kubernetes deployment
+- Auto-scaling infrastructure
+- Monitoring with Prometheus & Grafana
+- Centralized logging using ELK Stack
+- Blue-Green deployment strategy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# 👨‍💻 Author
 
-## Deploy on Vercel
+**Pankaj Suman**  
+Cloud & DevOps Engineer  
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+ 
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+⭐ If you found this project helpful, please consider **starring the repository**.
