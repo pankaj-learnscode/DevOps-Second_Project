@@ -160,7 +160,7 @@ The project uses a **CI/CD pipeline** to automate the deployment process.
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+https://github.com/pankaj-learnscode/DevOps-Second_Project.git
 ```
 
 ### 2. Navigate to Project
@@ -184,7 +184,7 @@ npm run dev
 Application will start on:
 
 ```
-http://localhost:3000
+http://localhost:3997
 ```
 
 ---
